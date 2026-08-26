@@ -1,0 +1,8 @@
+*.tfvars
+!terraform.tfvars.example
+.env
+!.env.example
+.terraform/
+*.tfstate
+*.tfstate.backup
+__pycache__/

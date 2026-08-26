@@ -1,0 +1,5 @@
+# Copie este arquivo para terraform.tfvars e preencha com seus valores reais
+# NUNCA commite o terraform.tfvars de verdade (ja esta no .gitignore)
+
+project_id = "seu-projeto-gcp-aqui"
+my_ip      = "0.0.0.0/32" # troque pelo seu IP real (https://api.ipify.org)
